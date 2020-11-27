@@ -1,0 +1,1 @@
+![software](![CASO DE USO](https://user-images.githubusercontent.com/73042712/100471820-aec55280-30a0-11eb-9225-2d6f1120aa0b.png))
